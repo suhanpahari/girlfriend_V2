@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "girlfriend_V2"
+version = "0.1.0"
+description = "A lightweight local chatbot with emotional modes using TinyLlama."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{ name = "Suhan" }]
+dependencies = ["llama-cpp-python", "requests", "tqdm"]
+
+[project.scripts]
+girlfriend_V2 = "girlfriend_V2.gui:ChatWindow"
